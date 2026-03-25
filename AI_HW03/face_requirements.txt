@@ -1,0 +1,8 @@
+# 把这两行注释掉
+# import face_recognition
+# import cv2
+
+# 保留基础界面代码，至少能跑起来
+import streamlit as st
+st.title("人脸检测系统（演示版）")
+st.info("当前环境暂未配置 face_recognition，仅展示界面")
